@@ -1,0 +1,24 @@
+# Atividade Prática - Objetos e Arrays com JSON
+
+Nome: Roberto Junio Silva De Freitas  
+Matrícula:  919376
+
+
+## Descrição
+
+Nesta atividade foi criado um catálogo simples de filmes e séries usando JavaScript.  
+Foram usados objetos, arrays e alguns iterators como forEach, map, filter, find, reduce, some e every.
+
+## Prints da atividade
+
+### Console do navegador
+
+No console aparece a listagem dos títulos, as médias e as verificações com some e every.
+
+![Print do console](imagens/console.png)
+
+### Página com o resumo
+
+Na página aparece o resumo dentro da div output, com total de itens, filmes, séries, não assistidos, média geral e top 3.
+
+![Print da página](imagens/pagina.png)
